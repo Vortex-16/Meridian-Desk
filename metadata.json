@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Desk",
+  "description": "Editorial productivity workspace for managing project briefs, operational playbooks, saved queues, and consultation bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
